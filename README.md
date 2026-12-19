@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Frame — Virtualized Photo Browser
 
 A responsive photo browser built with React, TypeScript, and Vite. This project demonstrates a maintainable component structure, a lightweight windowing/virtualization hook, photo search, a modal photo viewer, and keyboard navigation.
@@ -70,3 +71,6 @@ git push
 ```
 
 Share the repository link in `lf-task-submission` with `#evn-lf26-web-dev10`.
+=======
+# Virtualized-Photo-Browser
+>>>>>>> b75f658a3bf077112eb6b47ae8230ba1d6be1a60
