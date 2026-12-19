@@ -1,76 +1,115 @@
-<<<<<<< HEAD
-# Frame — Virtualized Photo Browser
+# Virtualized Photo Browser
 
-A responsive photo browser built with React, TypeScript, and Vite. This project demonstrates a maintainable component structure, a lightweight windowing/virtualization hook, photo search, a modal photo viewer, and keyboard navigation.
+A modern, responsive photo browsing application built with **React, TypeScript, and Vite**. This project focuses on improving code maintainability, component reusability, and performance through a virtualized photo gallery.
 
 ## Features
 
-- Responsive photo gallery layout
-- Virtualized photo rendering with overscan
-- Search by photo title, category, or photographer
-- Full-screen photo viewer
-- Previous/next controls and keyboard navigation
-- Escape closes the viewer; left/right arrows change photos
-- TypeScript types for photo data and component props
-- ESLint and Prettier configuration
+- **Virtualized Photo Grid** – Renders visible photo items to improve browsing performance.
+- **Search Photos** – Search photos using their titles.
+- **Photo Viewer** – View selected photos in a larger modal.
+- **Keyboard Navigation** – Navigate between photos using arrow keys and close the viewer with Escape.
+- **Responsive Design** – Adapts the layout to different screen sizes.
+- **Reusable Components** – Organized components for easier maintenance.
+- **TypeScript** – Provides type safety and better code organization.
 
-## Tech stack
+## Tech Stack
 
-- React 18
+- React
 - TypeScript
 - Vite
-- ESLint
-- Prettier
+- CSS3
+- Unsplash Images
 
-## Getting started
+## Project Structure
+
+```text
+virtualized-photo-browser/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Header.tsx
+│   │   ├── PhotoCard.tsx
+│   │   ├── PhotoGrid.tsx
+│   │   └── PhotoViewer.tsx
+│   ├── features/
+│   │   └── photos/
+│   │       └── photoData.ts
+│   ├── hooks/
+│   │   ├── useKeyboardNavigation.ts
+│   │   └── useVirtualization.ts
+│   ├── types/
+│   │   └── photo.ts
+│   ├── utils/
+│   │   └── photoUtils.ts
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── styles.css
+├── index.html
+├── package.json
+└── README.md
+```
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/thoufeekt361/Virtualized-Photo-Browser.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd Virtualized-Photo-Browser
+```
+
+### 3. Install dependencies
 
 ```bash
 npm install
+```
+
+### 4. Start the development server
+
+```bash
 npm run dev
 ```
 
-Open the local URL printed by Vite.
+Open the local URL displayed in your terminal to view the application.
 
-## Available scripts
+## Available Scripts
 
-```bash
-npm run dev          # Start development server
-npm run build        # Type-check and build for production
-npm run preview      # Preview production build
-npm run lint         # Run ESLint
-npm run format       # Format project files
-npm run format:check # Check formatting
-```
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts the development server |
+| `npm run build` | Builds the production application |
+| `npm run preview` | Previews the production build |
+| `npm run lint` | Runs ESLint checks |
 
-## Project structure
+## Learning Outcomes
 
-```text
-src/
-├── components/       # Reusable UI components
-├── features/photos/  # Photo collection data
-├── hooks/            # Virtualization and keyboard hooks
-├── types/            # Shared TypeScript types
-├── utils/            # Small reusable helpers
-├── App.tsx           # Main page composition and state
-├── main.tsx          # React entry point
-└── styles.css        # Global styles
-```
+- Understanding React component-based architecture.
+- Improving code readability and maintainability.
+- Working with TypeScript interfaces and types.
+- Implementing custom React hooks.
+- Understanding list virtualization concepts.
+- Managing keyboard events and component state.
+- Building responsive user interfaces.
 
-## Notes
+## Challenge
 
-The sample gallery uses remote Unsplash image URLs, so an internet connection is required to load the photos. The virtualization hook calculates the visible range and renders only that range plus a small overscan buffer. For a production gallery with thousands of items, consider a measured row-height strategy and a dedicated virtualization library such as `@tanstack/react-virtual`.
+**μLearn Foundation LF 2026**
 
-## Submission
+**Challenge:** From Messy to Maintainable – Refactor: Virtualized Photo Browser
 
-Suggested commit:
+**Category:** Web Development
 
-```bash
-git add .
-git commit -m "refactor: improve photo browser code structure"
-git push
-```
+## Author
 
-Share the repository link in `lf-task-submission` with `#evn-lf26-web-dev10`.
-=======
-# Virtualized-Photo-Browser
->>>>>>> b75f658a3bf077112eb6b47ae8230ba1d6be1a60
+**Thoufeek T**
+
+GitHub: [@thoufeekt361](https://github.com/thoufeekt361)
+
+---
+
+⭐ If you find this project useful, consider giving it a star!
