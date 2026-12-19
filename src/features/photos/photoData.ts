@@ -1,0 +1,103 @@
+import type { Photo } from '../../types/photo';
+
+const image = (id: string, width = 900) =>
+  `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=85`;
+
+export const photos: Photo[] = [
+  {
+    id: 1,
+    title: 'Quiet coastline',
+    category: 'Nature',
+    author: 'Luca Bravo',
+    imageUrl: image('photo-1507525428034-b723cf961d3e'),
+    description: 'Soft waves meeting a bright, open shoreline.',
+  },
+  {
+    id: 2,
+    title: 'Mountain air',
+    category: 'Landscape',
+    author: 'Simon Berger',
+    imageUrl: image('photo-1464822759023-fed622ff2c3b'),
+    description: 'A dramatic mountain range under a clear sky.',
+  },
+  {
+    id: 3,
+    title: 'City geometry',
+    category: 'Architecture',
+    author: 'Alex Knight',
+    imageUrl: image('photo-1480714378408-67cf0d13bc1b'),
+    description: 'Urban buildings and clean architectural lines.',
+  },
+  {
+    id: 4,
+    title: 'Desert silence',
+    category: 'Travel',
+    author: 'Annie Spratt',
+    imageUrl: image('photo-1509316785289-025f5b846b35'),
+    description: 'Warm desert tones and endless rolling dunes.',
+  },
+  {
+    id: 5,
+    title: 'Into the forest',
+    category: 'Nature',
+    author: 'Luca Bravo',
+    imageUrl: image('photo-1448375240586-882707db888b'),
+    description: 'A peaceful path surrounded by tall trees.',
+  },
+  {
+    id: 6,
+    title: 'Morning coffee',
+    category: 'Lifestyle',
+    author: 'Toa Heftiba',
+    imageUrl: image('photo-1495474472287-4d71bcdd2085'),
+    description: 'A slow morning and a freshly brewed cup.',
+  },
+  {
+    id: 7,
+    title: 'Ocean perspective',
+    category: 'Nature',
+    author: 'Jakob Owens',
+    imageUrl: image('photo-1518837695005-2083093ee35b'),
+    description: 'Deep blue water stretching toward the horizon.',
+  },
+  {
+    id: 8,
+    title: 'Minimal details',
+    category: 'Design',
+    author: 'Daniel Chen',
+    imageUrl: image('photo-1494438639946-1ebd1d20bf85'),
+    description: 'Simple objects arranged in a calm composition.',
+  },
+  {
+    id: 9,
+    title: 'Golden afternoon',
+    category: 'Travel',
+    author: 'Kalen Emsley',
+    imageUrl: image('photo-1470770841072-f978cf4d019e'),
+    description: 'A quiet lakeside scene in warm afternoon light.',
+  },
+  {
+    id: 10,
+    title: 'A little wild',
+    category: 'Nature',
+    author: 'Jordan Whitt',
+    imageUrl: image('photo-1472396961693-142e6e269027'),
+    description: 'Wildlife in its natural surroundings.',
+  },
+  {
+    id: 11,
+    title: 'Modern lines',
+    category: 'Architecture',
+    author: 'Joel Filipe',
+    imageUrl: image('photo-1511818966892-d7d671e672a2'),
+    description: 'A study of form, shadow, and modern design.',
+  },
+  {
+    id: 12,
+    title: 'Open road',
+    category: 'Travel',
+    author: 'Patrick Tomasso',
+    imageUrl: image('photo-1469854523086-cc02fe5d8800'),
+    description: 'A road leading into a wide-open landscape.',
+  },
+];
